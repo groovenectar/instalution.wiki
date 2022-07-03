@@ -1,4 +1,4 @@
-### Potential Pitfalls:
+### Potential Pitfalls
 
 - If you are proxying via Nginx, and run into an issue with Nginx serving static files via a specific user, then try this:
 
